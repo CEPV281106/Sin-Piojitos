@@ -1,0 +1,141 @@
+@charset "utf-8";
+/* CSS Document */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    font-family:'Fredoka',sans-serif;
+    background:#FFF8FC;
+
+}
+
+/* Encabezado */
+
+header{
+
+    height:90px;
+
+    background:#F9D8E7;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:20px 60px;
+
+}
+
+.logo{
+
+    width:70px;
+
+}
+
+header h1{
+
+    color:#8A4FFF;
+
+    font-size:40px;
+
+}
+
+nav a{
+
+    text-decoration:none;
+
+    color:#666;
+
+    margin-left:25px;
+
+    font-size:20px;
+
+    font-weight:bold;
+
+}
+
+nav a:hover{
+
+    color:#FF73B5;
+
+}
+
+/* Sección principal */
+
+.inicio{
+
+    display:flex;
+
+    justify-content:space-around;
+
+    align-items:center;
+
+    padding:80px;
+
+}
+
+.texto{
+
+    width:45%;
+
+}
+
+.texto h2{
+
+    font-size:55px;
+
+    color:#8A4FFF;
+
+    margin-bottom:20px;
+
+}
+
+.texto p{
+
+    font-size:22px;
+
+    color:#555;
+
+    line-height:35px;
+
+    margin-bottom:35px;
+
+}
+
+button{
+
+    background:#FF9FCF;
+
+    color:white;
+
+    border:none;
+
+    border-radius:40px;
+
+    padding:18px 35px;
+
+    font-size:20px;
+
+    font-family:'Fredoka';
+
+    cursor:pointer;
+
+}
+
+button:hover{
+
+    background:#ff7dbd;
+
+}
+
+.imagen img{
+
+    width:400px;
+
+}
